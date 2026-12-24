@@ -1,0 +1,17 @@
+CHAPTER 1: EXPLORATORY DATA ANALYSIS
+1.TYPES OF STRUCTURED DATA
+•	Numeric:
+Continuous (eg. Time duration and wind speed)
+Discrete (eg. Occurrence of an event)
+•	Categorical : (as a fixed state of values like type of TV screen , type of currency etc)
+Binary : like 0/1; yes/no ; true/false.
+Ordinal : data in which categories are ordered(eg. 1,2,3,4,5…..)
+
+
+2. DATA STRUCTURE
+     1.RECTANGULAR DATA (like a spreadsheet): it contains rows which indicates records(cases) and column which indicates features(variables).
+     2.TIME-SERIES DATA RECORDS: measurement of same variable ,data produced by devices.
+    3.SPATIAL DATA STRUCTURE 
+     4. GRAPH
+3.DATA DICTIONARY contains info about the whole dataset and also info about each and every variable (features)
+4.DATA CATALOG it is a collection of data dictionary containing additional info about the data.
